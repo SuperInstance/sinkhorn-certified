@@ -1,0 +1,14 @@
+[package]
+name = "sinkhorn-certified"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Sinkhorn optimal transport with certificates: marginal error, duality-gap cost bounds, exact 1-D OT, honest cannot-certify state"
+repository = "https://github.com/SuperInstance/sinkhorn-certified"
+homepage = "https://github.com/SuperInstance/sinkhorn-certified"
+documentation = "https://docs.rs/sinkhorn-certified"
+readme = "README.md"
+keywords = ["optimal-transport","sinkhorn","certificate","machine-learning"]
+categories = ["mathematics", "science"]
+
+[dependencies]
